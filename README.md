@@ -74,4 +74,9 @@ sklearn to demonstrate Information Retrieval using the Vector Space Model.
 
 ### Output:
 
+<img width="845" height="662" alt="image" src="https://github.com/user-attachments/assets/b8bc94ed-0cae-4c4b-a922-739a16485164" />
+
+
 ### Result:
+
+The TF-IDF and cosine similarity based search system successfully processed the query and retrieved the most relevant documents with their similarity scores.
